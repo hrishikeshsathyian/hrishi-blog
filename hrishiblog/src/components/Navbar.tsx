@@ -9,9 +9,9 @@ export default function Navbar() {
           hrishikeshsathyian
         </Link>
         <div className="space-x-5 pr-16">
-          <Link href="/blog" className='text-gray-300 hover:bg-gray-700 hover:text-white p-3 rounded-md text-sm font-bold'>Blog</Link>
-          <Link href="/projects" className='text-gray-300 hover:bg-gray-700 hover:text-white p-3 rounded-md text-sm font-bold'>Projects</Link>
-          <Link href="/about" className='text-gray-300 hover:bg-gray-700 hover:text-white p-3 rounded-md text-sm font-bold'>About</Link>
+          <Link href="/" className='text-gray-300 hover:bg-gray-700 hover:text-white p-3 rounded-md text-sm font-bold'>Blog</Link>
+          <Link href="/" className='text-gray-300 hover:bg-gray-700 hover:text-white p-3 rounded-md text-sm font-bold'>Projects</Link>
+          <Link href="/" className='text-gray-300 hover:bg-gray-700 hover:text-white p-3 rounded-md text-sm font-bold'>About</Link>
         </div>
       </nav>
     </header>
