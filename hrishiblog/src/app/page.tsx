@@ -124,13 +124,13 @@ export default function Home() {
                 <div ref={introRef}>
                 <div className="h-12" />
                 <p className="text-md text-gray-300 text-justify">
-                  i&apos;m a third year computer science undergraduate at the national university of singapore. i mostly build full-stack applications, passionate about projects that make the world a better place.
+                  i&apos;m a third year computer science undergraduate at the national university of singapore. i mostly build full-stack applications, and i am passionate about projects that make the world a better place.
 
                   
-                  ive recently been venturing into web3, and i cant wait to explore all the cool things that i could build in that space.
+                  ive recently been venturing into low-level languages like C++ and parallel programming, and i cant wait to explore all the cool things that i could build in that space.
                   <br />
                
-                  i’m actively exploring internships in software engineering, full-stack development, or blockchain development. if you think i&apos;d be a good fit for your team or project, feel free to reach out! I&apos;d love to connect and chat :)
+                  
                 </p>
                 <div className="space-x-3 mt-5">
                   <a href="mailto:hrishikeshsathyian2002@gmail.com" target="_blank"> 
